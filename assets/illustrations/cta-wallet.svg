@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 320" width="380" height="320">
+  <defs>
+    <!-- Card Gradients -->
+    <linearGradient id="primaryCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1e1e" />
+      <stop offset="100%" stop-color="#121212" />
+    </linearGradient>
+    <linearGradient id="purpleCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b5a3fc" />
+      <stop offset="100%" stop-color="#7352eb" />
+    </linearGradient>
+    <linearGradient id="pinkCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff758f" />
+      <stop offset="100%" stop-color="#ff758f" />
+    </linearGradient>
+    <linearGradient id="sparkleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#4cd0d0" />
+    </linearGradient>
+    
+    <!-- Shadow filters -->
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <drop-shadow dx="0" dy="8" stdDeviation="8" flood-color="#000000" flood-opacity="0.3" />
+    </filter>
+    <filter id="pocketShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <drop-shadow dx="0" dy="-4" stdDeviation="12" flood-color="#000000" flood-opacity="0.2" />
+    </filter>
+  </defs>
+
+  <!-- ================= CREDIT CARDS IN SLOTS ================= -->
+  <!-- Card 3: Red/Pink (Deepest Back) -->
+  <g class="cta-wallet-card-back cta-wallet-card" transform="translate(60, 40) rotate(-8)">
+    <rect width="240" height="150" rx="14" fill="#f8ad9d" filter="url(#cardShadow)" />
+    <!-- Abstract graphic -->
+    <circle cx="200" cy="40" r="30" fill="#f4978e" />
+    <circle cx="210" cy="50" r="20" fill="#f08080" />
+    <!-- Small card brand -->
+    <text x="24" y="32" font-family="'Inter', sans-serif" font-weight="700" font-size="12" fill="#ffffff" opacity="0.6">w.</text>
+  </g>
+
+  <!-- Card 2: Purple (Middle) -->
+  <g class="cta-wallet-card-mid cta-wallet-card" transform="translate(80, 25) rotate(6)">
+    <rect width="240" height="150" rx="14" fill="url(#purpleCardBg)" filter="url(#cardShadow)" />
+    <!-- Abstract graphic -->
+    <path d="M 120 150 Q 150 80 200 110 T 240 70 L 240 150 Z" fill="#ffffff" fill-opacity="0.15" />
+    <circle cx="200" cy="40" r="25" fill="#ffffff" fill-opacity="0.2" />
+    <!-- Small card brand -->
+    <text x="24" y="32" font-family="'Inter', sans-serif" font-weight="700" font-size="12" fill="#ffffff" opacity="0.8">w.</text>
+  </g>
+
+  <!-- Card 1: Primary Charcoal (Foreground Slide Card) -->
+  <g class="cta-wallet-card-front cta-wallet-card" transform="translate(70, 50) rotate(-2)">
+    <rect width="240" height="150" rx="14" fill="url(#primaryCardBg)" stroke="#2b2b2b" stroke-width="1.5" filter="url(#cardShadow)" />
+    
+    <!-- Card text brand -->
+    <text x="24" y="36" font-family="'Inter', sans-serif" font-weight="700" font-size="16" fill="#ffffff">w.</text>
+    <text x="40" y="36" font-family="'Inter', sans-serif" font-weight="700" font-size="16" fill="#ffffff" opacity="0.5">w.</text>
+    
+    <!-- Star Sparkle Icon -->
+    <path d="M 190 75 Q 190 50 205 50 Q 190 50 190 25 Q 190 50 175 50 Q 190 50 190 75 Z" fill="url(#sparkleGrad)" />
+    
+    <!-- Star Sparkle secondary -->
+    <path d="M 160 90 Q 160 80 167 80 Q 160 80 160 70 Q 160 80 153 80 Q 160 80 160 90 Z" fill="#b5a3fc" />
+    
+    <!-- Card Label -->
+    <text x="24" y="124" font-family="'Inter', sans-serif" font-weight="500" font-size="13" fill="#a0a0a0">Primary Card</text>
+  </g>
+
+  <!-- ================= WALLET POCKET SLEEVE ================= -->
+  <!-- The foreground sleeve that covers the cards' bottom halves -->
+  <g transform="translate(50, 120)">
+    <!-- Pocket Sleeve -->
+    <path d="M 0 30 Q 0 0 30 0 L 250 0 Q 280 0 280 30 L 280 160 Q 280 170 270 170 L 10 170 Q 0 170 0 160 Z" fill="#181818" stroke="#2b2b2b" stroke-width="1.5" filter="url(#pocketShadow)" />
+    <!-- Sleek horizontal pocket accent lines -->
+    <line x1="30" y1="40" x2="250" y2="40" stroke="#222222" stroke-width="2" />
+    <line x1="30" y1="80" x2="250" y2="80" stroke="#222222" stroke-width="2" />
+  </g>
+</svg>

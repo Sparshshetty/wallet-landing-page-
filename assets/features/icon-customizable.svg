@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4cd0d0" />
+      <stop offset="100%" stop-color="#2a9d8f" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <drop-shadow dx="0" dy="6" stdDeviation="4" flood-color="#4cd0d0" flood-opacity="0.3" />
+    </filter>
+  </defs>
+  <!-- Card Background in perspective -->
+  <rect x="8" y="16" width="48" height="32" rx="6" fill="url(#cardGrad)" transform="rotate(-6 32 32)" filter="url(#shadow)" />
+  <!-- Card Lines -->
+  <rect x="14" y="24" width="8" height="6" rx="1.5" fill="#ffffff" fill-opacity="0.8" transform="rotate(-6 32 32)" />
+  <rect x="26" y="26" width="22" height="3" rx="1" fill="#ffffff" fill-opacity="0.5" transform="rotate(-6 32 32)" />
+  <rect x="14" y="36" width="30" height="4" rx="1.5" fill="#ffffff" fill-opacity="0.3" transform="rotate(-6 32 32)" />
+</svg>
